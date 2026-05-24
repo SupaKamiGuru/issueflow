@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>IssueFlow</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+    <script defer src="/static/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>IssueFlow</h1>
+      <p class="subtitle">A simple issue tracker for the capstone workflow.</p>
+      <div id="message" class="message" data-kind="success" hidden></div>
+      <input id="user-id" type="hidden" value="" />
+      <input id="project-id" type="hidden" value="" />
+    </header>
+
+    <main>
+      <section class="grid">
+        <article class="card">
+          <h2>Create user</h2>
+          <form id="user-form">
+            <div class="field">
+              <label for="user-name">Name</label>
+              <input id="user-name" name="name" type="text" placeholder="Alice Developer" required />
+            </div>
+            <div class="field">
+              <label for="user-email">Email</label>
+              <input id="user-email" name="email" type="email" placeholder="alice@example.com" required />
+            </div>
+            <button type="submit">Create user</button>
+          </form>
+        </article>
+
+        <article class="card">
+          <h2>Create project</h2>
+          <form id="project-form">
+            <div class="field">
+              <label for="project-name">Name</label>
+              <input id="project-name" name="name" type="text" placeholder="AI-assisted Capstone" required />
+            </div>
+            <div class="field">
+              <label for="project-description">Description</label>
+              <textarea id="project-description" name="description" placeholder="Project description"></textarea>
+            </div>
+            <div class="field">
+              <label for="project-owner-id">Owner ID</label>
+              <input id="project-owner-id" name="owner_id" type="text" placeholder="Created user ID" />
+            </div>
+            <button type="submit">Create project</button>
+          </form>
+        </article>
+
+        <article class="card">
+          <h2>Create ticket</h2>
+          <form id="ticket-form">
+            <div class="field">
+              <label for="ticket-project-id">Project ID</label>
+              <input id="ticket-project-id" name="project_id" type="text" placeholder="Created project ID" />
+            </div>
+            <div class="field">
+              <label for="ticket-title">Title</label>
+              <input id="ticket-title" name="title" type="text" placeholder="Implement ticket workflow" required />
+            </div>
+            <div class="field">
+              <label for="ticket-description">Description</label>
+              <textarea id="ticket-description" name="description" placeholder="Ticket description"></textarea>
+            </div>
+            <div class="field">
+              <label for="ticket-priority">Priority</label>
+              <select id="ticket-priority" name="priority">
+                <option value="LOW">Low</option>
+                <option value="MEDIUM" selected>Medium</option>
+                <option value="HIGH">High</option>
+                <option value="CRITICAL">Critical</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="ticket-assignee-id">Assignee ID</label>
+              <input id="ticket-assignee-id" name="assignee_id" type="text" placeholder="Optional user ID" />
+            </div>
+            <div class="field">
+              <label for="ticket-created-by-id">Created by ID</label>
+              <input id="ticket-created-by-id" name="created_by_id" type="text" placeholder="Created user ID" />
+            </div>
+            <button type="submit">Create ticket</button>
+          </form>
+        </article>
+      </section>
+
+      <section class="two-column">
+        <article class="card">
+          <div style="display:flex; justify-content:space-between; gap:1rem; align-items:center;">
+            <h2>Tickets list</h2>
+            <button id="refresh-tickets" type="button" class="secondary">Refresh</button>
+          </div>
+          <ul id="tickets-list" class="list" aria-live="polite"></ul>
+        </article>
+
+        <article class="card">
+          <h2>Change ticket status</h2>
+          <form id="status-form">
+            <div class="field">
+              <label for="status-ticket-id">Ticket ID</label>
+              <input id="status-ticket-id" name="ticket_id" type="text" placeholder="Selected ticket ID" />
+            </div>
+            <div class="field">
+              <label for="ticket-status">New status</label>
+              <select id="ticket-status" name="new_status">
+                <option value="OPEN">Open</option>
+                <option value="IN_PROGRESS">In progress</option>
+                <option value="REVIEW">Review</option>
+                <option value="DONE">Done</option>
+                <option value="CANCELLED">Cancelled</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="status-changed-by-id">Changed by ID</label>
+              <input id="status-changed-by-id" name="changed_by_id" type="text" placeholder="Optional user ID" />
+            </div>
+            <button type="submit">Update status</button>
+          </form>
+
+          <h2 style="margin-top:1.5rem;">Ticket detail / comments</h2>
+          <div id="ticket-detail" class="empty">Select a ticket to view details.</div>
+          <div id="ticket-comments" class="empty">No ticket selected.</div>
+
+          <h2 style="margin-top:1.5rem;">Add comment</h2>
+          <form id="comment-form">
+            <div class="field">
+              <label for="comment-ticket-id">Ticket ID</label>
+              <input id="comment-ticket-id" name="ticket_id" type="text" placeholder="Selected ticket ID" />
+            </div>
+            <div class="field">
+              <label for="comment-author-id">Author ID</label>
+              <input id="comment-author-id" name="author_id" type="text" placeholder="Created user ID" />
+            </div>
+            <div class="field">
+              <label for="comment-body">Comment</label>
+              <textarea id="comment-body" name="body" placeholder="Looks good to me." required></textarea>
+            </div>
+            <button type="submit">Add comment</button>
+          </form>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

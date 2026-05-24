@@ -1,0 +1,30 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: issueflow
+      POSTGRES_USER: issueflow
+      POSTGRES_PASSWORD: issueflow
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U issueflow -d issueflow"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg2://issueflow:issueflow@postgres:5432/issueflow
+      ENVIRONMENT: development
+    ports:
+      - "8000:8000"
+
+volumes:
+  postgres-data:
