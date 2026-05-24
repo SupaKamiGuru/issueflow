@@ -2,6 +2,16 @@
 
 Save presentation and hand-in evidence here.
 
+Checklist of captured evidence screenshots:
+
+- [ ] `github-repo.png`
+- [ ] `github-actions-ci-green.png`
+- [ ] `github-release.png`
+- [ ] `deployed-app.png`
+- [ ] `deployed-swagger.png`
+- [ ] `deployed-health.png`
+- [ ] `deployed-ticket-workflow.png`
+
 Recommended screenshots:
 
 ```text

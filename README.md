@@ -167,6 +167,15 @@ The project will include:
 
 See [`docs/deployment.md`](docs/deployment.md).
 
+## Live Deployment
+
+The app is deployed on Render with PostgreSQL.
+
+- GitHub repository: [https://github.com/SupaKamiGuru/issueflow](https://github.com/SupaKamiGuru/issueflow)
+- Deployed app: [https://issueflow-g7jg.onrender.com/](https://issueflow-g7jg.onrender.com/)
+- Swagger/OpenAPI: [https://issueflow-g7jg.onrender.com/docs](https://issueflow-g7jg.onrender.com/docs)
+- Health check: [https://issueflow-g7jg.onrender.com/health](https://issueflow-g7jg.onrender.com/health)
+
 ## AI-assisted Development Process
 
 AI tools are used intentionally and documented.
@@ -196,6 +205,8 @@ Planned evidence:
 - Render deployment
 - Docker running locally
 - AGENTS.md/spec-driven development evidence
+
+See [`docs/evidence/README.md`](docs/evidence/README.md) for the current evidence checklist.
 
 ## Current Status
 

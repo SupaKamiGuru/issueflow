@@ -186,3 +186,14 @@ AI output is not accepted automatically. Each generated change must be reviewed 
 **Tests passed:** Yes, the backend tests and Ruff passed. Docker CLI checks could not run because `docker` is not installed in this environment.  
 **Docker validation:** Not run successfully in this environment because the Docker CLI is unavailable.  
 **Human review:** Required before acceptance; the generated code must still be reviewed and tested by the human developer.  
+
+## Entry 017 - Final Render deployment verification and documentation update
+
+**Tool:** Codex  
+**Date:** 2026-05-24  
+**Goal:** Record the live Render deployment URL and the manually verified deployed endpoints in the final documentation.  
+**Generated/changed files:** `README.md`, `docs/deployment.md`, `docs/evidence/README.md`, `docs/rubric-mapping.md`, `docs/ai-usage-log.md`  
+**Result:** Added the live Render URL, verified endpoint links, and the evidence checklist so the repository documentation matches the deployed app.  
+**Verification:** Human-led Render setup was completed and the deployed app was manually verified at `/`, `/docs`, `/health`, and `/tickets`.  
+**Secrets:** No secrets were documented or added.  
+**Human review:** Completed before acceptance.  

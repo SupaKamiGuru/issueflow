@@ -94,6 +94,21 @@ If you choose the GitHub Actions deploy-hook workflow, add this repository secre
 
 - `RENDER_DEPLOY_HOOK_URL`
 
+### Live Render URL
+
+The deployed application is live at:
+
+- [https://issueflow-g7jg.onrender.com/](https://issueflow-g7jg.onrender.com/)
+
+Manually verified deployed endpoints:
+
+- [https://issueflow-g7jg.onrender.com/](https://issueflow-g7jg.onrender.com/)
+- [https://issueflow-g7jg.onrender.com/docs](https://issueflow-g7jg.onrender.com/docs)
+- [https://issueflow-g7jg.onrender.com/health](https://issueflow-g7jg.onrender.com/health)
+- [https://issueflow-g7jg.onrender.com/tickets](https://issueflow-g7jg.onrender.com/tickets)
+
+The deployed GUI, Swagger/OpenAPI page, health endpoint, and tickets endpoint were manually checked on Render, and the GUI was verified to create a user, project, and ticket.
+
 ## GitHub Actions Workflows
 
 ### CI
@@ -143,6 +158,8 @@ Suggested evidence files:
 - `deployed-swagger.png`
 - `docker-compose-up.png`
 - `github-release.png`
+
+The human developer should place the final Render and GitHub screenshots in `docs/evidence/` using the names above where possible.
 
 ## Presentation Notes
 

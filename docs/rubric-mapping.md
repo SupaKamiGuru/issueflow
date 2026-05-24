@@ -2,7 +2,7 @@
 
 This document maps the project work to the assessment rubric.
 
-## 1. AI-assisted Development & Tooling — 40%
+## 1. AI-assisted Development & Tooling â€” 40%
 
 Evidence:
 
@@ -22,7 +22,7 @@ Planned presentation points:
 - Every major AI-generated change was checked against tests and architecture rules.
 - AGENTS.md controlled how the coding agent was allowed to work.
 
-## 2. Testing & Qualitätssicherung — 15%
+## 2. Testing & QualitÃ¤tssicherung â€” 15%
 
 Evidence:
 
@@ -39,7 +39,7 @@ Planned presentation points:
 - E2E test verifies a full workflow.
 - Tests are used as safety net for AI-assisted coding.
 
-## 3. CI / Release / CD & Deployment — 15%
+## 3. CI / Release / CD & Deployment â€” 15%
 
 Evidence:
 
@@ -47,6 +47,10 @@ Evidence:
 - `.github/workflows/release.yml`
 - `Dockerfile`
 - `docker-compose.yml`
+- GitHub Actions CI passed
+- GitHub release `v1.0.0` exists
+- Render deployment is live
+- deployed app URL: `https://issueflow-g7jg.onrender.com/`
 - Render deployment screenshots
 - GitHub release screenshot
 
@@ -57,7 +61,7 @@ Planned presentation points:
 - Docker supports reproducibility.
 - Render hosts the deployed app and PostgreSQL database.
 
-## 4. Dokumentation & Präsentation — 15%
+## 4. Dokumentation & PrÃ¤sentation â€” 15%
 
 Evidence:
 
@@ -75,7 +79,7 @@ Planned presentation points:
 - Architecture and tooling decisions are explicitly documented.
 - Reflection explains what worked and what did not.
 
-## 5. Problem & Use Case — 5%
+## 5. Problem & Use Case â€” 5%
 
 Evidence:
 
@@ -88,7 +92,7 @@ Planned presentation points:
 - Small teams need lightweight issue tracking.
 - The app implements a minimal but meaningful workflow.
 
-## 6. Architektur & Design — 5%
+## 6. Architektur & Design â€” 5%
 
 Evidence:
 
@@ -102,7 +106,7 @@ Planned presentation points:
 - Dependencies point inward.
 - Services implement use cases.
 
-## 7. Business-Logik & Domänenmodell — 5%
+## 7. Business-Logik & DomÃ¤nenmodell â€” 5%
 
 Evidence:
 
